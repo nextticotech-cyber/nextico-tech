@@ -45,7 +45,7 @@ const About = () => {
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-3xl mx-auto text-center space-y-6 animate-fade-in-up">
               <h1 className="text-5xl md:text-6xl font-bold">
-                About <span className="text-gradient">TechFlow</span>
+                About <span className="text-gradient">Nextico</span>
               </h1>
               <p className="text-xl text-muted-foreground">
                 We're a team of engineers, designers, and strategists building the future of digital products.

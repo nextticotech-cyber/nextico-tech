@@ -22,7 +22,7 @@ const Privacy = () => {
                 <section className="space-y-4">
                   <h2 className="text-2xl font-bold">Introduction</h2>
                   <p className="text-muted-foreground">
-                    TechFlow ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
+                    Nextico ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
                   </p>
                 </section>
 
@@ -62,7 +62,7 @@ const Privacy = () => {
                 <section className="space-y-4">
                   <h2 className="text-2xl font-bold">Your Rights</h2>
                   <p className="text-muted-foreground">
-                    You have the right to access, update, or delete your personal information. Contact us at privacy@techflow.com to exercise these rights.
+                    You have the right to access, update, or delete your personal information. Contact us at privacy@nextico.technology to exercise these rights.
                   </p>
                 </section>
 
@@ -71,7 +71,7 @@ const Privacy = () => {
                   <p className="text-muted-foreground">
                     If you have questions about this Privacy Policy, please contact us at:
                     <br />
-                    Email: privacy@techflow.com
+                    Email: privacy@nextico.technology
                     <br />
                     Address: 123 Tech Street, San Francisco, CA 94102
                   </p>

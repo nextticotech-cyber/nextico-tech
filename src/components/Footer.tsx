@@ -123,14 +123,6 @@ const Footer = () => {
                   Blog
                 </Link>
               </li>
-              <li>
-                <Link
-                  to="/careers"
-                  className="hover:text-primary transition-colors"
-                >
-                  Careers
-                </Link>
-              </li>
             </ul>
           </div>
 

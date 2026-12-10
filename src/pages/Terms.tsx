@@ -22,14 +22,14 @@ const Terms = () => {
                 <section className="space-y-4">
                   <h2 className="text-2xl font-bold">Agreement to Terms</h2>
                   <p className="text-muted-foreground">
-                    By accessing or using TechFlow's services, you agree to be bound by these Terms of Service. If you disagree with any part of these terms, you may not access our services.
+                    By accessing or using Nextico's services, you agree to be bound by these Terms of Service. If you disagree with any part of these terms, you may not access our services.
                   </p>
                 </section>
 
                 <section className="space-y-4">
                   <h2 className="text-2xl font-bold">Services</h2>
                   <p className="text-muted-foreground">
-                    TechFlow provides technology consulting, software development, and related services. The specific scope of services will be detailed in individual service agreements.
+                    Nextico provides technology consulting, software development, and related services. The specific scope of services will be detailed in individual service agreements.
                   </p>
                 </section>
 
@@ -40,7 +40,7 @@ const Terms = () => {
                   </p>
                   <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                     <li>All deliverables created for clients remain client property</li>
-                    <li>Pre-existing TechFlow intellectual property remains our property</li>
+                    <li>Pre-existing Nextico intellectual property remains our property</li>
                     <li>Custom solutions may include both client-owned and licensed components</li>
                   </ul>
                 </section>
@@ -62,7 +62,7 @@ const Terms = () => {
                 <section className="space-y-4">
                   <h2 className="text-2xl font-bold">Limitation of Liability</h2>
                   <p className="text-muted-foreground">
-                    To the maximum extent permitted by law, TechFlow shall not be liable for indirect, incidental, special, consequential, or punitive damages resulting from your use of our services.
+                    To the maximum extent permitted by law, Nextico shall not be liable for indirect, incidental, special, consequential, or punitive damages resulting from your use of our services.
                   </p>
                 </section>
 
@@ -78,7 +78,7 @@ const Terms = () => {
                   <p className="text-muted-foreground">
                     For questions about these Terms of Service, contact us at:
                     <br />
-                    Email: legal@techflow.com
+                    Email: legal@nextico.technology
                     <br />
                     Address: 123 Tech Street, San Francisco, CA 94102
                   </p>
