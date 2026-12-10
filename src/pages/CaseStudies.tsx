@@ -145,7 +145,7 @@ const CaseStudies = () => {
                       Technologies Used
                     </h3>
                     <div className="flex flex-wrap gap-2">
-                      {study.technologyStack.map((tech) => (
+                      {study.techStack.map((tech) => (
                         <span
                           key={tech}
                           className="px-3 py-1 rounded-full text-xs bg-muted text-foreground"

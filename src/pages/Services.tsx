@@ -126,7 +126,7 @@ const Services = () => {
                         Tech Stack
                       </h3>
                       <div className="flex flex-wrap gap-2">
-                        {service.technologyStack.map((tech) => (
+                        {service.techStack.map((tech) => (
                           <span
                             key={tech}
                             className="px-3 py-1 rounded-full text-xs bg-muted text-foreground"
