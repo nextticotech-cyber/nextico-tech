@@ -20,12 +20,12 @@ const Footer = () => {
             </p>
             <p className="text-muted-foreground text-xs">
               <a
-                href="https://nextico.tech"
+                href="https://nextico.technology"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-primary transition-colors"
               >
-                nextico.tech
+                nextico.technology
               </a>
             </p>
             <div className="flex space-x-4">
