@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Calendar, Clock, ArrowLeft, ArrowRight, User } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
-import { useEffect } from "react";
 import { blogPosts, categoryImages, getPostBySlug } from "@/data/blogPosts";
 
 const formatDate = (date: string) =>
@@ -12,10 +11,6 @@ const formatDate = (date: string) =>
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
   const post = getPostBySlug(slug);
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [slug]);
 
   if (!post) {
     return (
